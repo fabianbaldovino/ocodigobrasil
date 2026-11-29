@@ -21,6 +21,7 @@ export default function Footer() {
 
         <div className="footer-meta">
           <nav aria-label="Links do rodapé" className="footer-links">
+            <Link href="/conteudo">Artigos</Link>
             <a href="https://www.fabian.art.br/sobre" target="_blank" rel="noopener noreferrer">Fabian Baldovino</a>
             <a href="https://www.linkedin.com/in/fabianbaldovino/" target="_blank" rel="me noopener noreferrer">LinkedIn</a>
             <a href="https://www.instagram.com/fabianbaldovino9/" target="_blank" rel="me noopener noreferrer">Instagram</a>

@@ -6,6 +6,7 @@ import ActiveLink from '@/components/ActiveLink';
 import Footer from '@/components/Footer';
 import Analytics from '@/components/Analytics';
 import ThemeToggle from '@/components/ThemeToggle';
+import MenuCelular from '@/components/MenuCelular';
 import './globals.css';
 
 const inter = Inter({
@@ -85,10 +86,11 @@ export default function RootLayout({
               <Link href="/#consultoria" className="header-nav__link">Consultoria</Link>
               <Link href="/#manifesto" className="header-nav__link">Manifesto</Link>
               <ActiveLink href="/conteudo" className="header-nav__link">Artigos</ActiveLink>
+              <MenuCelular />
               <Link href="/#consultoria" className="header-nav__cta">
                 Conversar<span className="header-nav__cta-extra">com Fabian</span>
               </Link>
-              <ThemeToggle />
+              <span className="header-nav__tema"><ThemeToggle /></span>
             </nav>
           </div>
         </header>
