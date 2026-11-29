@@ -4,7 +4,6 @@ import { linkWhatsapp, produto } from '@/data/produto';
 import { MANIFESTO_PDF } from '@/lib/site';
 import CasaRuaSlider from './CasaRuaSlider';
 import Pilares from './Pilares';
-import Reveal from './Reveal';
 
 /**
  * Home: a tese do Código Brasil primeiro (problema, Casa × Rua, fundamentos, pilares),
@@ -153,8 +152,6 @@ function Cabeca({ num, rotulo }: { num: string; rotulo: string }) {
 export default function Home() {
   return (
     <>
-      <Reveal />
-
       {/* Abertura */}
       <section className="cb-hero" aria-labelledby="hero-titulo">
         <div className="cb-w">
@@ -186,15 +183,15 @@ export default function Home() {
         <div className="cb-w cb-grade">
           <Cabeca num="01" rotulo="O problema" />
           <div className="cb-corpo">
-            <h2 id="problema-titulo" data-reveal>Melhor produto. Menor preço.<br /><em>E mesmo assim, não vende.</em></h2>
-            <p className="cb-lead" data-reveal>
+            <h2 id="problema-titulo">Melhor produto. Menor preço.<br /><em>E mesmo assim, não vende.</em></h2>
+            <p className="cb-lead">
               Os manuais de marketing que usamos foram escritos para culturas que decidem por eficiência. No Brasil, a decisão
               vem antes da razão: em milissegundos, o cliente sente se a sua marca é ameaça ou abrigo. Só depois ele procura
               argumentos.
             </p>
             <ol className="cb-sinais">
               {SINAIS.map(([titulo, texto], i) => (
-                <li key={titulo} data-reveal>
+                <li key={titulo}>
                   <span className="cb-num">{String.fromCharCode(97 + i)}</span>
                   <h3>{titulo}</h3>
                   <p>{texto}</p>
@@ -210,13 +207,13 @@ export default function Home() {
         <div className="cb-w cb-grade">
           <Cabeca num="02" rotulo="A tese" />
           <div className="cb-corpo">
-            <blockquote className="cb-tese" data-reveal>
+            <blockquote className="cb-tese">
               <p id="tese-titulo">
                 Todo ato de consumo no Brasil é uma tentativa de trocar a frieza da <span className="cb-rua">Rua</span> pela
                 segurança da <em>Casa.</em>
               </p>
             </blockquote>
-            <div className="cb-duas" data-reveal>
+            <div className="cb-duas">
               <p>
                 <strong>Na Rua</strong> somos indivíduos: senha, fila, regra, protocolo. É o ambiente em que ninguém nos
                 conhece e onde é prudente desconfiar.
@@ -227,7 +224,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="cb-tradutor" data-reveal>
+            <div className="cb-tradutor">
               <div className="cb-tradutor-topo" aria-hidden="true">
                 <span />
                 <span className="cb-t-rua">Como soa na Rua</span>
@@ -250,14 +247,14 @@ export default function Home() {
         <div className="cb-w cb-grade">
           <Cabeca num="03" rotulo="Fundamentos" />
           <div className="cb-corpo">
-            <h2 id="fundamentos-titulo" data-reveal>Um método com base, <em>não um palpite.</em></h2>
-            <p className="cb-lead" data-reveal>
+            <h2 id="fundamentos-titulo">Um método com base, <em>não um palpite.</em></h2>
+            <p className="cb-lead">
               O Código Brasil cruza a antropologia do consumo com a prática de quem dirige comunicação de marca todos os dias.
               Três leituras sustentam a tese.
             </p>
             <div className="cb-fundamentos">
               {FUNDAMENTOS.map((f) => (
-                <article key={f.autor} data-reveal>
+                <article key={f.autor}>
                   <h3>{f.autor}</h3>
                   <p className="cb-obra">{f.obra}</p>
                   <p>{f.ideia}</p>
@@ -273,10 +270,10 @@ export default function Home() {
         <div className="cb-w cb-grade">
           <Cabeca num="04" rotulo="Os quatro pilares" />
           <div className="cb-corpo">
-            <h2 id="pilares-titulo" data-reveal>Como a tese vira <em>decisão de marca.</em></h2>
+            <h2 id="pilares-titulo">Como a tese vira <em>decisão de marca.</em></h2>
           </div>
         </div>
-        <div className="cb-w" data-reveal>
+        <div className="cb-w">
           <Pilares />
         </div>
       </section>
@@ -287,8 +284,8 @@ export default function Home() {
         <div className="cb-w cb-grade">
           <Cabeca num="05" rotulo="A consultoria" />
           <div className="cb-corpo">
-            <h2 id="consultoria-titulo" data-reveal>Diagnóstico Casa × Rua: da leitura da marca <em>à peça pronta.</em></h2>
-            <p className="cb-lead" data-reveal>
+            <h2 id="consultoria-titulo">Diagnóstico Casa × Rua: da leitura da marca <em>à peça pronta.</em></h2>
+            <p className="cb-lead">
               Para donos de clínicas, lojas, indústrias e empresas de serviço que sentem que perdem vendas mesmo entregando
               mais. O trabalho acontece em três entregas, conduzidas diretamente por Fabian.
             </p>
@@ -297,7 +294,7 @@ export default function Home() {
         <div className="cb-w">
           <ol className="cb-entregas">
             {ENTREGAS.map((e, i) => (
-              <li key={e.titulo} data-reveal>
+              <li key={e.titulo}>
                 <span className="cb-num">0{i + 1}</span>
                 <h3>{e.titulo}</h3>
                 <p className="cb-entrega-texto">{e.texto}</p>
@@ -310,7 +307,7 @@ export default function Home() {
             ))}
           </ol>
 
-          <div className="cb-comeco" data-reveal>
+          <div className="cb-comeco">
             <div className="cb-comeco-texto">
               <h3>Como começa</h3>
               <ol>
@@ -332,7 +329,7 @@ export default function Home() {
         <span id="baixar" className="cb-ancora" />
         <div className="cb-w cb-grade">
           <Cabeca num="06" rotulo="O manifesto" />
-          <div className="cb-corpo cb-manifesto" data-reveal>
+          <div className="cb-corpo cb-manifesto">
             <div className="cb-manifesto-capa">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -377,10 +374,10 @@ export default function Home() {
         <div className="cb-w cb-grade">
           <Cabeca num="07" rotulo="O Código na cultura" />
           <div className="cb-corpo">
-            <h2 id="cultura-titulo" data-reveal>A mesma tese, em marcas e fenômenos <em>que você conhece.</em></h2>
+            <h2 id="cultura-titulo">A mesma tese, em marcas e fenômenos <em>que você conhece.</em></h2>
             <ul className="cb-artigos">
               {ARTIGOS.map((a) => (
-                <li key={a.slug} data-reveal>
+                <li key={a.slug}>
                   <Link href={`/conteudo/${a.slug}/`}>
                     <h3>{a.titulo}</h3>
                     <p>{a.texto}</p>
@@ -389,7 +386,7 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <p className="cb-mais" data-reveal>
+            <p className="cb-mais">
               <Link href="/conteudo/">Ver todos os artigos <Seta /></Link>
             </p>
           </div>
@@ -401,11 +398,11 @@ export default function Home() {
         <div className="cb-w cb-grade">
           <Cabeca num="08" rotulo="Quem conduz" />
           <div className="cb-corpo cb-autor">
-            <div className="cb-autor-foto" data-reveal>
+            <div className="cb-autor-foto">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/home/fabian-1000.webp" alt="Retrato de Fabian Baldovino" width={1000} height={1000} loading="lazy" decoding="async" />
             </div>
-            <div className="cb-autor-texto" data-reveal>
+            <div className="cb-autor-texto">
               <h2 id="autor-titulo">Fabian Baldovino</h2>
               <p className="cb-autor-papel">Consultor de marca, brand filmmaker e autor de O Código Brasil</p>
               <p>
@@ -426,7 +423,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="cb-w cb-marcas-bloco" data-reveal>
+        <div className="cb-w cb-marcas-bloco">
           <p className="cb-rotulo cb-rotulo--solto">Marcas e instituições atendidas no audiovisual</p>
           <ul className="cb-marcas">
             {MARCAS.map((m) => (
@@ -450,7 +447,7 @@ export default function Home() {
         <div className="cb-w cb-grade">
           <Cabeca num="09" rotulo="Perguntas frequentes" />
           <div className="cb-corpo">
-            <h2 id="faq-titulo" data-reveal>Antes de conversar.</h2>
+            <h2 id="faq-titulo">Antes de conversar.</h2>
             <div className="cb-faq">
               {faqData.map((f) => (
                 <details key={f.question}>
@@ -466,14 +463,14 @@ export default function Home() {
       {/* Convite final */}
       <section className="cb-sec cb-noite cb-final" aria-labelledby="final-titulo">
         <div className="cb-w">
-          <h2 id="final-titulo" data-reveal>Vamos descobrir onde a sua marca ainda é Rua, <em>e abrir a Casa?</em></h2>
-          <div className="cb-final-acoes" data-reveal>
+          <h2 id="final-titulo">Vamos descobrir onde a sua marca ainda é Rua, <em>e abrir a Casa?</em></h2>
+          <div className="cb-final-acoes">
             <BotaoConversa />
             <a className="cb-btn cb-btn--linha" href={MANIFESTO_PDF} download>
               Baixar o manifesto <span className="cb-btn-meta">PDF grátis</span>
             </a>
           </div>
-          <p className="cb-nota" data-reveal>A primeira conversa é gratuita e sem compromisso, por mensagens no WhatsApp.</p>
+          <p className="cb-nota">A primeira conversa é gratuita e sem compromisso, por mensagens no WhatsApp.</p>
         </div>
       </section>
     </>

@@ -57,7 +57,7 @@ O site vende a consultoria de marca de Fabian Baldovino para donos de empresa. E
 
 A tese Casa × Rua continua sendo o fio condutor, mas agora como conteúdo, não como efeito: a Rua aparece nas seções em noite (`.cb-noite`), em azul frio e fonte de protocolo; a Casa aparece no papel claro, na serifa em itálico e no acento terracota.
 
-Os tokens vivem em `src/app/globals.css` (`--cb-*`) e valem para o cabeçalho, o rodapé, a home (`src/app/home.css`, escopo `.cb-home`) e os artigos (escopo `.cb-artigo`). O miolo das páginas legais (termos, privacidade, reembolso) ainda usa o visual antigo (Playfair, mogno): é dívida de migração.
+Os tokens vivem em `src/app/globals.css` (`--cb-*`, inclusive os de movimento) e valem para o cabeçalho, o rodapé, a home (`src/app/home.css`, escopo `.cb-home`) e os artigos (escopo `.cb-artigo`). O miolo das páginas legais (termos, privacidade, reembolso) ainda usa o visual antigo (Playfair, mogno): é dívida de migração.
 
 ## Colors
 
@@ -101,7 +101,17 @@ Ordem da home: abertura (com o comparador Rua × Casa), o problema, a tese, fund
 
 ## Motion
 
-Só entrada suave dos blocos ao chegarem à tela (`Reveal.tsx`) e transições curtas de hover. Com `prefers-reduced-motion` tudo aparece parado.
+Referência: as skills de Emil Kowalski (github.com/emilkowalski/skills). Movimento só com propósito nomeado (feedback, troca de estado, continuidade, explicação); nunca "porque fica bonito".
+
+- **Sem entrada por rolagem.** O conteúdo está sempre visível; não existe fade-in genérico de seção.
+- **Curvas** em `globals.css`: `--cb-ease-out` (`cubic-bezier(0.23, 1, 0.32, 1)`) para entradas e respostas, `--cb-ease-in-out` (`cubic-bezier(0.77, 0, 0.175, 1)`) para movimento em tela. Nunca `ease-in`, nunca `transition: all`.
+- **Durações:** pressão 160ms (`--cb-t-press`), hover 150ms (`--cb-t-hover`), troca de estado 220ms (`--cb-t-ui`). Interface abaixo de 300ms.
+- **Pressão:** todo botão tem `:active` com `scale(0.97)`.
+- **Hover** só dentro de `@media (hover: hover) and (pointer: fine)`, e só cor ou um pequeno deslocamento de seta; nada de animar `padding`, `margin` ou altura no hover.
+- **Pilares:** os painéis dividem a mesma célula e trocam por crossfade (opacidade + `blur(2px)`), por transição, que pode ser interrompida.
+- **FAQ:** abre com altura e opacidade via `::details-content` + `interpolate-size`, como melhoria progressiva.
+- **Movimento reduzido** é menos, não zero: sai deslocamento e escala, ficam trocas curtas de cor e opacidade.
+- Só se animam `transform`, `opacity`, `filter` leve e `clip-path`.
 
 ## Do's and Don'ts
 
