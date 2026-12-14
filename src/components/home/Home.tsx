@@ -400,7 +400,7 @@ export default function Home() {
           <div className="cb-corpo cb-autor">
             <div className="cb-autor-foto">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/home/fabian-1000.webp" alt="Retrato de Fabian Baldovino" width={1000} height={1000} loading="lazy" decoding="async" />
+              <img src="/home/fabian-autor-1000.webp" alt="Retrato de Fabian Baldovino" width={1000} height={1000} loading="lazy" decoding="async" />
             </div>
             <div className="cb-autor-texto">
               <h2 id="autor-titulo">Fabian Baldovino</h2>
