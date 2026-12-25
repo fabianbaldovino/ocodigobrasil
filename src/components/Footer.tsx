@@ -24,7 +24,7 @@ export default function Footer() {
             <Link href="/conteudo">Artigos</Link>
             <a href="https://www.fabian.art.br/sobre" target="_blank" rel="noopener noreferrer">Fabian Baldovino</a>
             <a href="https://www.linkedin.com/in/fabianbaldovino/" target="_blank" rel="me noopener noreferrer">LinkedIn</a>
-            <a href="https://www.instagram.com/fabianbaldovino9/" target="_blank" rel="me noopener noreferrer">Instagram</a>
+            <a href="https://www.instagram.com/baldovinofilmes/" target="_blank" rel="me noopener noreferrer">Instagram</a>
             <a href="https://www.youtube.com/@FabianBaldovino9" target="_blank" rel="me noopener noreferrer">YouTube</a>
             <Link href="/privacidade">Privacidade</Link>
             <Link href="/termos">Termos de Uso</Link>

@@ -12,9 +12,9 @@ export function generatePerson() {
     "url": "https://www.fabian.art.br",
     "sameAs": [
       "https://www.linkedin.com/in/fabianbaldovino/",
-      "https://www.instagram.com/fabianbaldovino9/",
+      "https://www.instagram.com/baldovinofilmes/",
       "https://www.youtube.com/@FabianBaldovino9",
-      "https://www.threads.com/@fabianbaldovino9",
+      "https://www.threads.com/@baldovinofilmes",
       // Mesma pessoa do portfólio: liga esta entidade ao Person de www.fabian.art.br
       "https://www.fabian.art.br/sobre"
     ],
