@@ -38,7 +38,7 @@ export default function AuthorBio({ text = DEFAULT_TEXT, showPhoto = true }: Aut
           Conheça o trabalho de Fabian Baldovino<span className="sr-only"> (abre em nova aba)</span>
         </a>
         <p className="author-bio__redes">
-          <a href="https://www.linkedin.com/in/fabianbaldovino/" target="_blank" rel="me noopener noreferrer">LinkedIn</a> &middot; <a href="https://www.instagram.com/fabianbaldovino9/" target="_blank" rel="me noopener noreferrer">Instagram</a> &middot; <a href="https://www.youtube.com/@FabianBaldovino9" target="_blank" rel="me noopener noreferrer">YouTube</a>
+          <a href="https://www.linkedin.com/in/fabianbaldovino/" target="_blank" rel="me noopener noreferrer">LinkedIn</a> &middot; <a href="https://www.instagram.com/baldovinofilmes/" target="_blank" rel="me noopener noreferrer">Instagram</a> &middot; <a href="https://www.youtube.com/@FabianBaldovino9" target="_blank" rel="me noopener noreferrer">YouTube</a>
           <br />
           Portfólio: <a href="https://www.fabian.art.br" target="_blank" rel="noopener noreferrer">Fabian Baldovino</a> &middot; <a href={LOCAL_URL} target="_blank" rel="noopener noreferrer">Produtora de vídeo em Porto Alegre</a>
         </p>
